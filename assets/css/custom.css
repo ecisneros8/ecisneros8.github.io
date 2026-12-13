@@ -314,6 +314,38 @@ ol.bibliography { padding-left: 0; }
 .project-card p  { font-size: 0.9rem; color: #475569; margin-bottom: 0.5rem; }
 .project-card p:last-child { margin-bottom: 0; }
 
+/* Optional figure / GIF / video at the top of a project card */
+.project-media {
+  margin: -1.4rem -1.5rem 1rem;          /* bleed to the card edges */
+  border-radius: 10px 10px 0 0;
+  overflow: hidden;
+  background: #0b0d12;
+}
+.project-media img,
+.project-media video {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.project-media figcaption {
+  font-size: 0.75rem;
+  color: #94a3b8;
+  padding: 0.35rem 0.75rem;
+}
+
+/* Optional row of links (poster, slides, paper, code…) in a project card */
+.project-links { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.75rem; }
+.project-links a {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #1e40af;
+  border: 1px solid #bfdbfe;
+  border-radius: 999px;
+  padding: 0.2rem 0.7rem;
+  text-decoration: none;
+}
+.project-links a:hover { background: #eff6ff; }
+
 /* ── People ───────────────────────────────────────────────── */
 .people-group { margin-bottom: 2.5rem; }
 .people-group:last-child { margin-bottom: 0; }

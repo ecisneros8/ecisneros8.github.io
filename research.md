@@ -28,34 +28,75 @@ title: Research
 
   <div class="project-grid">
 
+    <!--
+      Optional media at the top of a card — use ONE of these, placed right
+      after <div class="project-card">. Files can live in assets/images/.
+
+      Figure or GIF:
+        <figure class="project-media">
+          <img src="/assets/images/my-figure.png" alt="Short description">
+        </figure>
+
+      Movie (autoplays muted and loops, like a GIF; poster= is the still shown while loading):
+        <figure class="project-media">
+          <video src="/assets/images/my-movie.mp4" poster="/assets/images/my-movie.jpg"
+                 autoplay muted loop playsinline preload="metadata"></video>
+        </figure>
+
+      Optional links row, at the bottom of the card:
+        <div class="project-links"><a href="...">Poster</a> <a href="...">Paper</a></div>
+    -->
+
     <div class="project-card">
-      <h3>[Project Title 1]</h3>
+      <figure class="project-media">
+        <video src="/talks/dfd-2026/media/results/3d/vid-crater-v-flat-stacked.mp4"
+               poster="/talks/dfd-2026/media/results/3d/vid-crater-v-flat-stacked.jpg"
+               autoplay muted loop playsinline preload="metadata"
+               aria-label="Simulation of laser energy deposition over a flat wall and over a crater"></video>
+      </figure>
+      <h3>Laser-induced Aerodynamics over Craters</h3>
       <p>
-        Brief description of this project — the problem it addresses, the
-        numerical approach, and the expected impact.
-        [Replace with your actual project details.]
+        Lasers can disrupt hypersonic boundary layers, but much of
+        what we know about flow response to laser energy deposition
+        comes from quiescent gases. We study the flow response to
+        laser-induced breakdown and ablation near walls with craters.
       </p>
-      <p class="text-muted text-sm">Funded by: [Agency / Grant #]</p>
+      <!-- <p class="text-muted text-sm">Funded by: [Agency / Grant #]</p> -->
+      <div class="project-links">
+        <a href="/talks/dfd-2026/poster.html">APS DFD 2026 interactive poster &rarr;</a>
+      </div>
     </div>
 
     <div class="project-card">
-      <h3>[Project Title 2]</h3>
+      <h3>Supersonic Combustion Theory, Modeling &amp; UQ</h3>
       <p>
-        What numerical methods are you developing? What physical phenomena are
-        you studying? What are the key deliverables?
-        [Replace with your actual project details.]
+      Supersonic combustion promises more efficient power generation
+      and propulsion. We seek to create computational combustion
+      models with quantitative estimates of their error, to inform
+      design beyond the laboratory.
       </p>
-      <p class="text-muted text-sm">Funded by: [Agency / Grant #]</p>
+      <!-- <p class="text-muted text-sm">Funded by: [Agency / Grant #]</p> -->
     </div>
 
     <div class="project-card">
-      <h3>[Project Title 3]</h3>
+      <h3>Peristalsis in the Human Body </h3>
       <p>
-        Description including any collaborating institutions, experimental
-        partners, or specific aerospace applications being targeted.
-        [Replace with your actual project details.]
+Organs like the brain and the intestine pump material around through
+peristalsis. We study how bacterial concentration changes with
+different peristaltic inputs, and how it affects the tissue around the
+pumping tubes.
       </p>
-      <p class="text-muted text-sm">In collaboration with: [Partner institution]</p>
+      <p class="text-muted text-sm">In collaboration with Mauro Rodriguez (Brown University)</p>
+    </div>
+
+    <div class="project-card">
+      <h3>The Fluid Mechanics of Crop Epidemics </h3>
+      <p>
+Crop disease can incur billions of dollars in losses. We investigate
+the fluid flows that promote disease spread, with focus on sensing,
+mitigation and treatment.
+      </p>
+      <p class="text-muted text-sm">In collaboration with Kaique Alves (Bayer AG)</p>
     </div>
 
     <!-- Add more project cards above this comment -->

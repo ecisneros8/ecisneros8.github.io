@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en" data-root="..">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Numerical Solver · Laser Energy Deposition Over Craters</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script src="../assets/js/config.js"></script>
+  <script src="../assets/js/main.js"></script>
+</head>
+<body data-section="2">
+  <div class="section-page">
+
+    <header class="section-bar">
+      <a class="btn btn-home" href="../presentation.html">&larr; Outline</a>
+      <div class="section-heading">
+        <span class="section-kicker" data-kicker>Section 3</span>
+        <h1 class="section-title">Numerical Solver</h1>
+      </div>
+      <nav class="section-pager" data-pager aria-label="Section navigation"></nav>
+    </header>
+
+    <main class="section-content">
+      <!-- ===== SECTION CONTENT: Numerical Solver ===== -->
+      <div class="slides">
+
+        <!-- Slide 1: MFC blurb (facts from Wilfong et al., CPC 2026 / arXiv:2503.07953) -->
+        <section class="slide">
+          <p class="callout"><strong>MFC</strong>: open-source exascale solver for compressible multiphase and reacting flows</p>
+          <ul class="bullets">
+            <li>Conservation equations in diffuse-interface multicomponent form (five-/six-equation models)</li>
+            <li>Shock capturing: finite volumes with WENO reconstruction (3rd&ndash;7th order) and HLLC Riemann solver</li>
+            <li>SSP Runge&ndash;Kutta time stepping</li>
+            <li>Ghost-cell immersed boundaries for complex surfaces (analytic shapes or STL geometry)</li>
+            <li>Runs on NVIDIA and AMD GPUs via OpenACC/OpenMP</li>
+            <li>&gt;90% weak-scaling efficiency on Frontier and El Capitan</li>
+            <li>Verified with hundreds of regression tests on every code change</li>
+            <li>MIT license</li>
+          </ul>
+          <p class="cite">B. Wilfong <em>et al.</em>, &ldquo;MFC 5.0: An exascale many-physics flow solver,&rdquo; <em>Comput. Phys. Commun.</em> <strong>322</strong>, 110055 (2026) &middot; <a class="ext" href="https://github.com/MFlowCode/MFC" target="_blank" rel="noopener">github.com/MFlowCode/MFC</a></p>
+        </section>
+
+      </div>
+      <!-- ===== /SECTION CONTENT ===== -->
+    </main>
+
+    <footer class="section-foot">
+      <nav class="slide-nav" data-slide-nav aria-label="Slides"></nav>
+      <a class="btn" href="../presentation.html">&larr; Back to outline</a>
+    </footer>
+
+  </div>
+</body>
+</html>

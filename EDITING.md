@@ -79,6 +79,32 @@ Copy one `<li class="pub-item">` block and fill in:
 Copy one `<div class="project-card">` block inside `.project-grid` and update
 the `<h3>` title, description `<p>`, and funding note.
 
+### Adding a figure, GIF, or movie to a project card
+Put the file in `assets/images/`, then add one of these right after the
+card's opening `<div class="project-card">` (a template is also commented in
+`research.md`):
+```html
+<figure class="project-media">
+  <img src="/assets/images/my-figure.gif" alt="Short description">
+</figure>
+
+<figure class="project-media">
+  <video src="/assets/images/my-movie.mp4" poster="/assets/images/my-movie.jpg"
+         autoplay muted loop playsinline preload="metadata"></video>
+</figure>
+```
+Prefer short MP4s over GIFs — they are far smaller. Links (poster, paper,
+code) go in a `<div class="project-links">` at the bottom of the card.
+
+---
+
+## Talks & posters → `talks/`
+
+Self-contained HTML talks/posters live in their own folder, e.g.
+`talks/dfd-2026/` (copied from the `aps-dfd-2026` repo; `poster.html` is the
+entry point → `/talks/dfd-2026/poster.html`). To update it, re-copy the
+changed files from that repo and push.
+
 ---
 
 ## People page → `people.md`

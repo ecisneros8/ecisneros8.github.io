@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en" data-root="..">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flow Configuration · Laser Energy Deposition Over Craters</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script src="../assets/js/config.js"></script>
+  <script src="../assets/js/main.js"></script>
+</head>
+<body data-section="1">
+  <div class="section-page">
+
+    <header class="section-bar">
+      <a class="btn btn-home" href="../presentation.html">&larr; Outline</a>
+      <div class="section-heading">
+        <span class="section-kicker" data-kicker>Section 2</span>
+        <h1 class="section-title">Flow Configuration</h1>
+      </div>
+      <nav class="section-pager" data-pager aria-label="Section navigation"></nav>
+    </header>
+
+    <main class="section-content">
+      <!-- ===== SECTION CONTENT: Flow Configuration ===== -->
+      <div class="slides">
+
+        <!-- Slide 1: configuration schematic (inline SVG, transparent background, recoloured for the dark theme by .fig-flow rules in style.css; source: media/flow/flow-config.svg) -->
+        <section class="slide">
+          <figure class="slide-figure">
+            <svg id="cfgdiag" class="fig fig-flow" viewBox="0 0 960 600" width="100%" role="img" aria-label="To-scale flow configuration: Wang asymmetric hot kernel, 4.59 R_k long, on the axis of a hemispherical crater of radius 3 R_k, its small tip 1.09 R_k from the wall plane. A dashed circle of radius R_k shows the sphere of equal volume. Kernel at 30,000 K, density equal to ambient, pressure 100 atm, deposited energy 13.1 mJ; ambient air at 300 K and 1 atm; isothermal no-slip wall at 300 K" xmlns="http://www.w3.org/2000/svg" style="color:#1b1f24" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif" font-size="15">
+<defs><marker id="cfa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 z" fill="currentColor"/></marker><pattern id="cfh" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="9" stroke="#1f5f8b" stroke-width="1.2" opacity="0.45"/></pattern></defs>
+<path d="M700.0,40 L900,40 L900,540 L700.0,540 L700.0,460.0 A180.0,180.0 0 0 0 700.0,100.0 Z" fill="#c9ced4"/><path d="M700.0,40 L900,40 L900,540 L700.0,540 L700.0,460.0 A180.0,180.0 0 0 0 700.0,100.0 Z" fill="url(#cfh)" stroke="#1f5f8b" stroke-width="2"/>
+<line x1="700.0" y1="100.0" x2="700.0" y2="460.0" stroke="#1f5f8b" stroke-width="1.2" stroke-dasharray="5 4"/>
+<line x1="340" y1="280.0" x2="886.0" y2="280.0" stroke="#5b6470" stroke-width="1" stroke-dasharray="14 4 3 4"/>
+<text x="874.0" y="272.0" text-anchor="end" font-size="13" style="fill:#5b6470">axis of symmetry</text>
+<path d="M411.62,234.60 L621.31,264.87 A15.29,15.29 0 0 1 621.31,295.13 L411.62,325.40 A45.87,45.87 0 1 1 411.62,234.60 Z" fill="#b4441c" fill-opacity="0.85" stroke="#b4441c" stroke-width="1.5"/>
+<circle cx="460.0" cy="280.0" r="60.0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-dasharray="6 4"/>
+<line x1="460.0" y1="280.0" x2="494.4" y2="329.1" stroke="currentColor" stroke-width="1.4" marker-end="url(#cfa)"/>
+<circle cx="460.0" cy="280.0" r="2.5" fill="currentColor"/>
+<text x="500.4" y="333.1" text-anchor="start" font-weight="600">R<tspan dy="4" font-size="0.72em">k</tspan><tspan dy="-4"> </tspan></text>
+<line x1="440.0" y1="337.0" x2="470.0" y2="388.0" stroke="currentColor" stroke-width="0.8"/>
+<text x="470.0" y="404.0" text-anchor="middle">sphere of equal volume (dashed):</text>
+<text x="470.0" y="422.0" text-anchor="middle">R<tspan dy="4" font-size="0.72em">k</tspan><tspan dy="-4"> </tspan> = 0.5 mm defines the kernel size</text>
+<line x1="405.1" y1="280.0" x2="372.6" y2="312.4" stroke="#ffffff" stroke-width="1.2"/>
+<text x="369.1" y="338.0" text-anchor="end">R<tspan dy="4" font-size="0.72em">1</tspan><tspan dy="-4"> </tspan> = 0.76 R<tspan dy="4" font-size="0.72em">k</tspan><tspan dy="-4"> </tspan></text>
+<line x1="619.1" y1="280.0" x2="629.9" y2="290.8" stroke="#ffffff" stroke-width="1.2"/>
+<line x1="628.1" y1="293.0" x2="623.1" y2="338.0" stroke="currentColor" stroke-width="0.8"/>
+<text x="623.1" y="354.0" text-anchor="middle">R<tspan dy="4" font-size="0.72em">2</tspan><tspan dy="-4"> </tspan> = 0.25 R<tspan dy="4" font-size="0.72em">k</tspan><tspan dy="-4"> </tspan></text>
+<line x1="359.2" y1="270.0" x2="359.2" y2="182.0" stroke="currentColor" stroke-width="0.6"/>
+<line x1="634.4" y1="270.0" x2="634.4" y2="182.0" stroke="currentColor" stroke-width="0.6"/>
+<line x1="359.2" y1="188.0" x2="634.4" y2="188.0" stroke="currentColor" stroke-width="1.2" marker-start="url(#cfa)" marker-end="url(#cfa)"/><text x="496.8" y="180.0" text-anchor="middle">L = 4.59 R<tspan dy="4" font-size="0.72em">k</tspan><tspan dy="-4"> </tspan> = 2.29 mm</text>
+<line x1="634.4" y1="182.0" x2="634.4" y2="124.0" stroke="currentColor" stroke-width="0.6"/>
+<line x1="634.4" y1="130.0" x2="700.0" y2="130.0" stroke="currentColor" stroke-width="1.2" marker-start="url(#cfa)" marker-end="url(#cfa)"/><text x="698.0" y="122.0" text-anchor="end">gap H = 1.09 R<tspan dy="4" font-size="0.72em">k</tspan><tspan dy="-4"> </tspan></text>
+<text x="698.0" y="104.0" text-anchor="end" font-size="13" style="fill:#5b6470">sweep: 1.09, 2, 3, 4, 4.59 R<tspan dy="4" font-size="0.72em">k</tspan><tspan dy="-4"> </tspan></text>
+<line x1="700.0" y1="280.0" x2="815.7" y2="142.1" stroke="currentColor" stroke-width="1.4" marker-end="url(#cfa)"/>
+<text x="790.0" y="122.0" text-anchor="start" font-weight="600">R<tspan dy="4" font-size="0.72em">c</tspan><tspan dy="-4"> </tspan> = 3 R<tspan dy="4" font-size="0.72em">k</tspan><tspan dy="-4"> </tspan></text>
+<text x="794.0" y="310.0" text-anchor="middle" font-size="13">hemispherical</text>
+<text x="794.0" y="326.0" text-anchor="middle" font-size="13">crater, depth 3 R<tspan dy="4" font-size="0.72em">k</tspan><tspan dy="-4"> </tspan></text>
+<text x="694.0" y="478.0" text-anchor="end" font-size="13" style="fill:#5b6470">crater mouth, y = 0</text>
+<text x="930" y="280.0" text-anchor="middle" transform="rotate(90 930 280.0)">no-slip isothermal wall, T<tspan dy="4" font-size="0.72em">w</tspan><tspan dy="-4"> </tspan> = 300 K</text>
+<line x1="700.0" y1="570" x2="620.0" y2="570" stroke="currentColor" stroke-width="1.2" marker-end="url(#cfa)"/>
+<text x="612.0" y="575.0" text-anchor="end" font-weight="600">y</text>
+<text x="706.0" y="575.0" text-anchor="start" font-size="13">0</text>
+<text x="20.0" y="64.0" text-anchor="start" font-size="17" font-weight="600" style="fill:#b4441c">Hot kernel</text>
+<text x="20.0" y="86.0" text-anchor="start">T<tspan dy="4" font-size="0.72em">k</tspan><tspan dy="-4"> </tspan> = 30 000 K = 100 T<tspan dy="4" font-size="0.72em">∞</tspan><tspan dy="-4"> </tspan></text>
+<text x="20.0" y="108.0" text-anchor="start">ρ<tspan dy="4" font-size="0.72em">k</tspan><tspan dy="-4"> </tspan> = ρ<tspan dy="4" font-size="0.72em">∞</tspan><tspan dy="-4"> </tspan> (isochoric),  p<tspan dy="4" font-size="0.72em">k</tspan><tspan dy="-4"> </tspan> = 100 p<tspan dy="4" font-size="0.72em">∞</tspan><tspan dy="-4"> </tspan></text>
+<text x="20" y="130" font-weight="600" style="fill:#b4441c">energy  E<tspan dy="4" font-size="0.72em">k</tspan><tspan dy="-4"> </tspan> = 13.1 mJ</text>
+<text x="36.0" y="152.0" text-anchor="start" font-size="13">E<tspan dy="4" font-size="0.72em">k</tspan><tspan dy="-4"> </tspan> = (p<tspan dy="4" font-size="0.72em">k</tspan><tspan dy="-4"> </tspan> − p<tspan dy="4" font-size="0.72em">∞</tspan><tspan dy="-4"> </tspan>) V<tspan dy="4" font-size="0.72em">k</tspan><tspan dy="-4"> </tspan> / (γ − 1)</text>
+<text x="36.0" y="174.0" text-anchor="start" font-size="13">V<tspan dy="4" font-size="0.72em">k</tspan><tspan dy="-4"> </tspan> = (4/3) π R<tspan dy="4" font-size="0.72em">k</tspan><tspan dy="-4"> </tspan>³ (volume)</text>
+<text x="20.0" y="196.0" text-anchor="start">shape: L/2R<tspan dy="4" font-size="0.72em">1</tspan><tspan dy="-4"> </tspan> = 3,  R<tspan dy="4" font-size="0.72em">1</tspan><tspan dy="-4"> </tspan>/R<tspan dy="4" font-size="0.72em">2</tspan><tspan dy="-4"> </tspan> = 3</text>
+<text x="20.0" y="240.0" text-anchor="start" font-size="17" font-weight="600" style="fill:#1f5f8b">Ambient air</text>
+<text x="20.0" y="262.0" text-anchor="start">T<tspan dy="4" font-size="0.72em">∞</tspan><tspan dy="-4"> </tspan> = 300 K,  p<tspan dy="4" font-size="0.72em">∞</tspan><tspan dy="-4"> </tspan> = 1 atm</text>
+<text x="20.0" y="284.0" text-anchor="start">γ = 1.4,  Pr = 0.72,  μ = 1.85×10⁻⁵ Pa s</text>
+<text x="20.0" y="306.0" text-anchor="start">a<tspan dy="4" font-size="0.72em">∞</tspan><tspan dy="-4"> </tspan> = 347 m/s,  R<tspan dy="4" font-size="0.72em">k</tspan><tspan dy="-4"> </tspan> / a<tspan dy="4" font-size="0.72em">∞</tspan><tspan dy="-4"> </tspan> = 1.44 µs</text>
+<text x="20.0" y="328.0" text-anchor="start">ρ<tspan dy="4" font-size="0.72em">∞</tspan><tspan dy="-4"> </tspan> a<tspan dy="4" font-size="0.72em">∞</tspan><tspan dy="-4"> </tspan> R<tspan dy="4" font-size="0.72em">k</tspan><tspan dy="-4"> </tspan> / μ = 1.1×10⁴</text>
+<text x="20.0" y="372.0" text-anchor="start" font-size="17" font-weight="600">Numerics</text>
+<text x="20.0" y="394.0" text-anchor="start">24 × 48 × 24 R<tspan dy="4" font-size="0.72em">k</tspan><tspan dy="-4"> </tspan>, 32 points per R<tspan dy="4" font-size="0.72em">k</tspan><tspan dy="-4"> </tspan></text>
+<text x="20.0" y="416.0" text-anchor="start">immersed-boundary wall, 0 ≤ t ≤ 1 ms</text>
+</svg>
+          </figure>
+          <p class="cite">Asymmetric kernel model: Wang <em>et al.</em>, <em>J. Fluid Mech.</em> (2020)</p>
+        </section>
+
+      </div>
+      <!-- ===== /SECTION CONTENT ===== -->
+    </main>
+
+    <footer class="section-foot">
+      <nav class="slide-nav" data-slide-nav aria-label="Slides"></nav>
+      <a class="btn" href="../presentation.html">&larr; Back to outline</a>
+    </footer>
+
+  </div>
+</body>
+</html>

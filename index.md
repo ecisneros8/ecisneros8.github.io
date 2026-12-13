@@ -59,11 +59,11 @@ hero: true
   <div class="section-label">Focus Areas</div>
   <h2>Research Interests</h2>
   <ul class="interests-list">
-    <li>Turbulent combustion and high-speed reacting flows</li>
-    <li>Shock-wave / turbulence interactions and their effect on mixing and combustion</li>
+    <li>Turbulent combustion and high-speed reacting flows, including shock--turbulence interations</li>
     <li>Bayesian uncertainty quantification (UQ) and model reduction</li>
-    <li>Direct numerical simulation (DNS) and large-eddy simulation (LES) of compressible flows</li>
-    <li>Code generation and programming languages</li>
+    <li>Biological flows and biomechanics, including injured crops and animals</li>
+    <li>Code generation and programming, including automatic differentiation </li>
+    <li>Numerical methods, including finite elements and summation-by-parts operators</li>
   </ul>
 </section>
 
@@ -74,9 +74,23 @@ hero: true
   <div class="news-list">
 
   <div class="news-item">
-      <span class="news-date">March 2026</span>
+      <span class="news-date">January 2027</span>
       <span class="news-text">
-        Vincenzo Russo starts as postdoctoral researcher in our group. Welcome Vincenzo!
+        Esteban will present his paper on sensitivities of compressible flames on January 15 at AIAA SciTech 2027.
+      </span>
+    </div>
+
+  <div class="news-item">
+      <span class="news-date">Spring 2027</span>
+      <span class="news-text">
+        Graduate course on <strong>Hydrodynamic Stability</strong> [ME 610/AE 690] coming this spring - see <a href="/teaching/">Teaching</a> for details.
+      </span>
+    </div>
+
+    <div class="news-item">
+      <span class="news-date">November 2026</span>
+      <span class="news-text">
+        Esteban presented novel work on laser energy deposition near craters as an Interact Talk at APS DFD 2026 &mdash; <a href="/talks/dfd-2026/poster.html">explore the interactive poster</a>.
       </span>
     </div>
 

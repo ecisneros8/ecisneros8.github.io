@@ -88,7 +88,7 @@ hero: true
     </div>
 
     <div class="news-item">
-      <span class="news-date">November 2026</span>
+      <span class="news-date">Nov 2026</span>
       <span class="news-text">
         Esteban presented novel work on laser energy deposition near craters as an Interact Talk at APS DFD 2026 &mdash; <a href="/talks/dfd-2026/poster.html">explore the interactive poster</a>.
       </span>

@@ -68,6 +68,10 @@ title: Research
     </div>
 
     <div class="project-card">
+      <figure class="project-media crop">
+        <img src="/assets/images/fig-turbulent-flame.png"
+             alt="Simulation of a turbulent flame" loading="lazy">
+      </figure>
       <h3>Supersonic Combustion Theory, Modeling &amp; UQ</h3>
       <p>
       Supersonic combustion promises more efficient power generation
@@ -79,7 +83,12 @@ title: Research
     </div>
 
     <div class="project-card">
-      <h3>Peristalsis in the Human Body </h3>
+      <figure class="project-media">
+        <video src="/assets/images/vid-peristalsis.mp4" poster="/assets/images/vid-peristalsis.jpg"
+               autoplay muted loop playsinline preload="metadata"
+               aria-label="Simulation of flow, nutrient, and bacteria concentration in a peristaltic channel"></video>
+      </figure>
+      <h3>Peristalsis in the Human Body</h3>
       <p>
 Organs like the brain and the intestine pump material around through
 peristalsis. We study how bacterial concentration changes with
@@ -90,7 +99,12 @@ pumping tubes.
     </div>
 
     <div class="project-card">
-      <h3>The Fluid Mechanics of Crop Epidemics </h3>
+      <figure class="project-media">
+        <video src="/assets/images/vid-epidemic.mp4" poster="/assets/images/vid-epidemic.jpg"
+               autoplay muted loop playsinline preload="metadata"
+               aria-label="Simulation of airborne spore transport and soybean canopy infection over the southeastern United States"></video>
+      </figure>
+      <h3>The Fluid Mechanics of Crop Epidemics</h3>
       <p>
 Crop disease can incur billions of dollars in losses. We investigate
 the fluid flows that promote disease spread, with focus on sensing,

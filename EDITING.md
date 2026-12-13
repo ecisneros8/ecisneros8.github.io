@@ -93,6 +93,10 @@ card's opening `<div class="project-card">` (a template is also commented in
          autoplay muted loop playsinline preload="metadata"></video>
 </figure>
 ```
+All media is shown in the same 16:9 frame so the titles line up across
+cards; anything of a different shape is cropped from its centre. To keep the
+top or bottom instead, write `class="project-media focus-top"` (or
+`focus-bottom`).
 Prefer short MP4s over GIFs — they are far smaller. Links (poster, paper,
 code) go in a `<div class="project-links">` at the bottom of the card.
 

@@ -325,14 +325,14 @@ ol.bibliography { padding-left: 0; }
 .project-media video {
   display: block;
   width: 100%;
-  height: auto;
-}
-/* Add class "crop" to a tall image to show a wide band from its middle */
-.project-media.crop img {
+  /* Same frame on every card so the titles below line up */
   aspect-ratio: 16 / 9;
   object-fit: cover;
   object-position: center;
 }
+/* Pick which part of the media stays in the frame (default: centre) */
+.project-media.focus-top img,    .project-media.focus-top video    { object-position: top; }
+.project-media.focus-bottom img, .project-media.focus-bottom video { object-position: bottom; }
 .project-media figcaption {
   font-size: 0.75rem;
   color: #94a3b8;

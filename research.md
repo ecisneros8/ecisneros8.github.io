@@ -43,12 +43,16 @@ title: Research
                  autoplay muted loop playsinline preload="metadata"></video>
         </figure>
 
+      Media is shown in a 16:9 frame so titles line up across cards; a
+      differently shaped file is cropped from its centre. To keep its top or
+      bottom instead, use class="project-media focus-top" (or focus-bottom).
+
       Optional links row, at the bottom of the card:
         <div class="project-links"><a href="...">Poster</a> <a href="...">Paper</a></div>
     -->
 
     <div class="project-card">
-      <figure class="project-media">
+      <figure class="project-media focus-top">
         <video src="/talks/dfd-2026/media/results/3d/vid-crater-v-flat-stacked.mp4"
                poster="/talks/dfd-2026/media/results/3d/vid-crater-v-flat-stacked.jpg"
                autoplay muted loop playsinline preload="metadata"
@@ -68,7 +72,7 @@ title: Research
     </div>
 
     <div class="project-card">
-      <figure class="project-media crop">
+      <figure class="project-media">
         <img src="/assets/images/fig-turbulent-flame.png"
              alt="Simulation of a turbulent flame" loading="lazy">
       </figure>
@@ -83,7 +87,7 @@ title: Research
     </div>
 
     <div class="project-card">
-      <figure class="project-media">
+      <figure class="project-media focus-top">
         <video src="/assets/images/vid-peristalsis.mp4" poster="/assets/images/vid-peristalsis.jpg"
                autoplay muted loop playsinline preload="metadata"
                aria-label="Simulation of flow, nutrient, and bacteria concentration in a peristaltic channel"></video>

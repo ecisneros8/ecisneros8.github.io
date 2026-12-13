@@ -87,7 +87,7 @@ title: Research
     </div>
 
     <div class="project-card">
-      <figure class="project-media focus-top">
+      <figure class="project-media focus-bottom">
         <video src="/assets/images/vid-peristalsis.mp4" poster="/assets/images/vid-peristalsis.jpg"
                autoplay muted loop playsinline preload="metadata"
                aria-label="Simulation of flow, nutrient, and bacteria concentration in a peristaltic channel"></video>
